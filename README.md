@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou a Natallya Paulino! 👋
 
-<!--
-**natallyapaulino387-tech/natallyapaulino387-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Seja bem-vindo(a) ao meu perfil do GitHub! Estou em transição/início de carreira no mundo da tecnologia e dedicando meus estudos ao desenvolvimento de software.
 
-Here are some ideas to get you started:
+## 🚀 Sobre mim
+- 📚 Atualmente focada em aprender desenvolvimento web e lógica de programação.
+- 🎯 Meu objetivo é evoluir minhas habilidades técnicas para construir meus primeiros projetos completos.
+- ⚡ "Vivendo o melhor de mim" e buscando evoluir um pouco mais todos os dias.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias e Ferramentas em Estudo
+- **Linguagens & Web:** HTML5, JavaScript, Python
+- **Controle de Versão:** Git, GitHub
+- **Editor de Código:** VS Code
+
+## 📫 Como me encontrar
+- 💼 LinkedIn: [Natallya Paulino no LinkedIn](https://linkedin.com)
+- 📸 Instagram: [@natallya10natallya_comedia](http://instagram.com)
